@@ -1,0 +1,55 @@
+# Core Side Corporate Website - Robots.txt
+# サイト: https://coreside.site/
+
+User-agent: *
+Allow: /
+
+# 主要ページへのクロール許可
+Allow: /index.html
+Allow: /company.html
+Allow: /business.html
+Allow: /contact.html
+
+# CSS・JavaScript・画像ファイルへのアクセス許可
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# サイトマップの場所を指定
+Sitemap: https://coreside.site/sitemap.xml
+
+# クロール頻度の調整（負荷軽減）
+Crawl-delay: 1
+
+# 検索エンジン別の設定
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# 不要なボットのブロック（セキュリティ向上）
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# 将来的に追加される可能性のあるファイル・ディレクトリ
+# 現在は存在しないが、作成予定の場合
+# Allow: /blog/
+# Allow: /portfolio/
+# Allow: /news/
+
+# 一時的にクロールを避けたいファイルがある場合
+# Disallow: /temp/
+# Disallow: /draft/
+
+# ホスト名の正規化（wwwありなし統一）
+Host: coreside.site
